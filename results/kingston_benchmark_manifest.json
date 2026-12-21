@@ -1,0 +1,84 @@
+{
+  "processor": "ibm_kingston",
+  "architecture": "IBM Heron r2 (156-qubit heavy-hex)",
+  "shots_per_circuit": 4096,
+  "benchmarks": [
+    {
+      "name": "9-Bus Heavy-Hex Microgrid QAOA (p=3)",
+      "job_id": "dcfcatdorb1c738v1m90",
+      "qubits": 9,
+      "triads": 3,
+      "metrics": {
+        "ss_qaoa_approx_ratio": 0.6709,
+        "raw_qaoa_approx_ratio": 0.6703,
+        "xy4_dd_approx_ratio": 0.6629,
+        "ss_qaoa_mean_energy": -3.8302,
+        "raw_qaoa_mean_energy": -3.8185,
+        "xy4_dd_mean_energy": -3.6590,
+        "ss_qaoa_total_gates": 1297,
+        "xy4_dd_total_gates": 3510,
+        "two_qubit_cz_gates": 90,
+        "meta_lambda_raw": 0.01030,
+        "meta_lambda_ss_qaoa": 0.00869,
+        "ss_qaoa_compile_ms": 114.1,
+        "xy4_dd_compile_ms": 270.4
+      }
+    },
+    {
+      "name": "Frustrated-Loop Grid Classical Baseline Comparison",
+      "job_id": "dcfc6cd97ukc738tmoqg",
+      "qubits": 9,
+      "triads": 3,
+      "metrics": {
+        "exact_global_optimum": -8.26,
+        "greedy_local_search_energy": -6.16,
+        "greedy_approx_ratio": 0.9003,
+        "ss_qaoa_sampled_optimum": -8.26,
+        "ss_qaoa_total_gates": 1300,
+        "xy4_dd_total_gates": 6780
+      }
+    },
+    {
+      "name": "15-Qubit (5-Triad) Chiral Phase Mechanism Ablation",
+      "job_id": "dcfcgg197ukc738tn44g",
+      "qubits": 15,
+      "triads": 5,
+      "metrics": {
+        "unmitigated_fidelity": 0.7502,
+        "zero_angle_echo_fidelity": 0.7567,
+        "meta_lambda_unmitigated": 0.0958,
+        "meta_lambda_pi_over_2": 0.0409,
+        "meta_lambda_triple_attractor": 0.0383,
+        "mean_triad_fidelity_gain_pct_min": 4.91,
+        "mean_triad_fidelity_gain_pct_max": 5.65
+      }
+    },
+    {
+      "name": "21-Qubit (7-Triad) Corner-to-Corner Mirror Scaling",
+      "job_id": "dcfeafgm0k8s738nn77g",
+      "qubits": 21,
+      "triads": 7,
+      "depths": {
+        "d4_80cz": {
+          "ss_qaoa_recovery": 0.5713,
+          "raw_recovery": 0.5339,
+          "xy4_dd_recovery": 0.5535
+        },
+        "d8_160cz": {
+          "ss_qaoa_recovery": 0.4622,
+          "raw_recovery": 0.3926,
+          "xy4_dd_recovery": 0.3916,
+          "meta_lambda_raw": 0.0461,
+          "meta_lambda_ss_qaoa": 0.0221
+        },
+        "d12_240cz": {
+          "ss_qaoa_recovery": 0.3354,
+          "raw_recovery": 0.3337,
+          "xy4_dd_recovery": 0.3223,
+          "ss_qaoa_compile_ms": 85.5,
+          "xy4_dd_compile_ms": 1038.2
+        }
+      }
+    }
+  ]
+}
