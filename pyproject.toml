@@ -1,1 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ss-qaoa-energy"
+version = "0.1.0"
+description = "Topology-Guided Seam-Stabilized QAOA (SS-QAOA) for Multi-Bus Power Grid Unit Commitment and Transmission Congestion Optimization"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Robert Burks" }
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.11.0",
+    "qiskit>=1.0.0",
+    "qiskit-aer>=0.14.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["ss_qaoa_energy*"]
 
