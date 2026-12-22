@@ -1,0 +1,82 @@
+{
+  "benchmark": "NSF_QuantumX_Energy_Grid_9Bus_QAOA",
+  "timestamp_utc": "2026-12-13T16:21:05.638586+00:00",
+  "backend": "ibm_kingston",
+  "runtime_job_id": "dcfcatdorb1c738v1m90",
+  "qaoa_reps": 3,
+  "shots_per_arm": 4096,
+  "triple_attractor_T": 1.694401,
+  "classical_baselines": {
+    "exact_min_energy": -10.92,
+    "exact_max_energy": 10.62,
+    "optimal_bitstring": "010101010",
+    "exact_solve_ms": 1.522,
+    "greedy_heuristic_energy": -10.92,
+    "greedy_approx_ratio": 1.0,
+    "greedy_solve_ms": 0.085
+  },
+  "quantum_arms": {
+    "arm1_raw_qaoa": {
+      "mean_energy": -3.81854,
+      "best_sampled_energy": -10.92,
+      "approximation_ratio": 0.670313,
+      "simplex": {
+        "E": 0.670246,
+        "B": 0.019998,
+        "C": 0.309656,
+        "O": 0.0001,
+        "conservation_sum": 1.0,
+        "meta_lambda_divergence": 0.01013
+      },
+      "compiler": {
+        "compile_time_ms": 75.017,
+        "total_depth": 487,
+        "two_qubit_gates": 90,
+        "total_gates": 673
+      }
+    },
+    "arm2_xy4_dd_qaoa": {
+      "mean_energy": -3.658994,
+      "best_sampled_energy": -10.92,
+      "approximation_ratio": 0.662906,
+      "simplex": {
+        "E": 0.66284,
+        "B": 0.019998,
+        "C": 0.317062,
+        "O": 0.0001,
+        "conservation_sum": 1.0,
+        "meta_lambda_divergence": 0.010302
+      },
+      "compiler": {
+        "compile_time_ms": 270.449,
+        "total_depth": 582,
+        "two_qubit_gates": 90,
+        "total_gates": 3510
+      }
+    },
+    "arm3_seam_stabilized_qaoa": {
+      "mean_energy": -3.830156,
+      "best_sampled_energy": -10.92,
+      "approximation_ratio": 0.670852,
+      "simplex": {
+        "E": 0.670785,
+        "B": 0.019998,
+        "C": 0.309117,
+        "O": 0.0001,
+        "conservation_sum": 1.0,
+        "meta_lambda_divergence": 0.008689
+      },
+      "compiler": {
+        "compile_time_ms": 114.135,
+        "total_depth": 491,
+        "two_qubit_gates": 90,
+        "total_gates": 1297
+      }
+    }
+  },
+  "headline_summary": {
+    "ar_gain_vs_raw_pct": 0.08,
+    "ar_gain_vs_xy4_pct": 1.2,
+    "added_two_qubit_gates_vs_raw": 0
+  }
+}

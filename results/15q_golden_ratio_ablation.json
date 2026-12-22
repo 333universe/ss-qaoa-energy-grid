@@ -1,0 +1,121 @@
+{
+  "benchmark": "15Q_5Triad_GoldenRatio_KAM_Ablation",
+  "timestamp_utc": "2026-12-13T16:31:09.306892+00:00",
+  "backend": "ibm_kingston",
+  "runtime_job_id": "dcfcggl97ukc738tn44g",
+  "num_qubits": 15,
+  "num_triads": 5,
+  "trotter_steps": 6,
+  "shots_per_arm": 4096,
+  "arms": {
+    "arm1_unmitigated": {
+      "mean_w_triad_fidelity": 0.750244,
+      "per_triad_w_fidelity": [
+        0.7905,
+        0.8079,
+        0.7786,
+        0.814,
+        0.5603
+      ],
+      "mean_t1_ground_sink": 0.146924,
+      "mean_t2_branch_imbalance": 0.040601,
+      "meta_lambda_divergence": 0.095794,
+      "simplex": {
+        "E": 0.750169,
+        "B": 0.136381,
+        "C": 0.11335,
+        "O": 0.0001,
+        "conservation_sum": 1.0
+      },
+      "compiler": {
+        "echo_theta_rad": null,
+        "two_qubit_gates": 183,
+        "depth": 876,
+        "compile_ms": 11.43
+      }
+    },
+    "arm2_rational_zero_echo": {
+      "mean_w_triad_fidelity": 0.756689,
+      "per_triad_w_fidelity": [
+        0.7974,
+        0.8091,
+        0.7917,
+        0.8113,
+        0.574
+      ],
+      "mean_t1_ground_sink": 0.147607,
+      "mean_t2_branch_imbalance": 0.039358,
+      "meta_lambda_divergence": 0.091644,
+      "simplex": {
+        "E": 0.756614,
+        "B": 0.130989,
+        "C": 0.112297,
+        "O": 0.0001,
+        "conservation_sum": 1.0
+      },
+      "compiler": {
+        "echo_theta_rad": 0.0,
+        "two_qubit_gates": 183,
+        "depth": 876,
+        "compile_ms": 8.62
+      }
+    },
+    "arm3_rational_clifford_pi_2": {
+      "mean_w_triad_fidelity": 0.792578,
+      "per_triad_w_fidelity": [
+        0.814,
+        0.8184,
+        0.7932,
+        0.8191,
+        0.7183
+      ],
+      "mean_t1_ground_sink": 0.149316,
+      "mean_t2_branch_imbalance": 0.023449,
+      "meta_lambda_divergence": 0.038336,
+      "simplex": {
+        "E": 0.792499,
+        "B": 0.061779,
+        "C": 0.145622,
+        "O": 0.0001,
+        "conservation_sum": 1.0
+      },
+      "compiler": {
+        "echo_theta_rad": 1.570796,
+        "two_qubit_gates": 183,
+        "depth": 879,
+        "compile_ms": 8.48
+      }
+    },
+    "arm4_golden_attractor_T": {
+      "mean_w_triad_fidelity": 0.787061,
+      "per_triad_w_fidelity": [
+        0.8162,
+        0.8096,
+        0.7766,
+        0.8215,
+        0.7114
+      ],
+      "mean_t1_ground_sink": 0.154541,
+      "mean_t2_branch_imbalance": 0.024966,
+      "meta_lambda_divergence": 0.040919,
+      "simplex": {
+        "E": 0.786982,
+        "B": 0.065878,
+        "C": 0.14704,
+        "O": 0.0001,
+        "conservation_sum": 1.0
+      },
+      "compiler": {
+        "echo_theta_rad": 1.694401,
+        "two_qubit_gates": 183,
+        "depth": 879,
+        "compile_ms": 9.54
+      }
+    }
+  },
+  "comparison_summary": {
+    "golden_gain_vs_unmitigated_pct": 4.91,
+    "golden_gain_vs_zero_echo_pct": 4.01,
+    "golden_gain_vs_clifford_pi2_pct": -0.7
+  }
+}

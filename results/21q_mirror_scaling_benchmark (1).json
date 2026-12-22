@@ -1,0 +1,202 @@
+{
+  "benchmark": "21Q_7Triad_CornerToCorner_Mirror_Scaling",
+  "timestamp_utc": "2026-12-13T19:00:50.749065+00:00",
+  "backend": "ibm_kingston",
+  "runtime_job_id": "dcfeafgm0k8s738nn77g",
+  "num_qubits": 21,
+  "num_triads": 7,
+  "mirror_depths": [
+    4,
+    8,
+    12
+  ],
+  "shots_per_circuit": 4096,
+  "scaling_results": {
+    "d_4": {
+      "raw": {
+        "exact_21q_mirror_fidelity": 0.533936,
+        "mirror_polarization": 0.533935,
+        "mean_7triad_survival": 0.907366,
+        "mean_hamming_error": 0.79,
+        "meta_lambda_divergence": 0.029124,
+        "simplex": {
+          "E": 0.907275,
+          "B": 0.029121,
+          "C": 0.063504,
+          "O": 0.0001,
+          "conservation_sum": 1.0
+        },
+        "compiler": {
+          "two_qubit_gates": 80,
+          "total_gates": 711,
+          "circuit_depth": 53,
+          "compile_ms": 402.81
+        }
+      },
+      "xy4_dd": {
+        "exact_21q_mirror_fidelity": 0.553467,
+        "mirror_polarization": 0.553467,
+        "mean_7triad_survival": 0.912772,
+        "mean_hamming_error": 0.7334,
+        "meta_lambda_divergence": 0.025868,
+        "simplex": {
+          "E": 0.912681,
+          "B": 0.025865,
+          "C": 0.061354,
+          "O": 0.0001,
+          "conservation_sum": 1.0
+        },
+        "compiler": {
+          "two_qubit_gates": 80,
+          "total_gates": 994,
+          "circuit_depth": 68,
+          "compile_ms": 672.52
+        }
+      },
+      "seam_stabilized": {
+        "exact_21q_mirror_fidelity": 0.571289,
+        "mirror_polarization": 0.571289,
+        "mean_7triad_survival": 0.915527,
+        "mean_hamming_error": 0.7034,
+        "meta_lambda_divergence": 0.02444,
+        "simplex": {
+          "E": 0.915436,
+          "B": 0.024437,
+          "C": 0.060027,
+          "O": 0.0001,
+          "conservation_sum": 1.0
+        },
+        "compiler": {
+          "two_qubit_gates": 80,
+          "total_gates": 810,
+          "circuit_depth": 63,
+          "compile_ms": 98.24
+        }
+      }
+    },
+    "d_8": {
+      "raw": {
+        "exact_21q_mirror_fidelity": 0.392578,
+        "mirror_polarization": 0.392578,
+        "mean_7triad_survival": 0.861293,
+        "mean_hamming_error": 1.2,
+        "meta_lambda_divergence": 0.046138,
+        "simplex": {
+          "E": 0.861207,
+          "B": 0.046133,
+          "C": 0.09256,
+          "O": 0.0001,
+          "conservation_sum": 1.0
+        },
+        "compiler": {
+          "two_qubit_gates": 160,
+          "total_gates": 1385,
+          "circuit_depth": 105,
+          "compile_ms": 501.76
+        }
+      },
+      "xy4_dd": {
+        "exact_21q_mirror_fidelity": 0.391602,
+        "mirror_polarization": 0.391601,
+        "mean_7triad_survival": 0.858712,
+        "mean_hamming_error": 1.2168,
+        "meta_lambda_divergence": 0.0439,
+        "simplex": {
+          "E": 0.858626,
+          "B": 0.043896,
+          "C": 0.097377,
+          "O": 0.0001,
+          "conservation_sum": 1.0
+        },
+        "compiler": {
+          "two_qubit_gates": 160,
+          "total_gates": 1830,
+          "circuit_depth": 140,
+          "compile_ms": 764.7
+        }
+      },
+      "seam_stabilized": {
+        "exact_21q_mirror_fidelity": 0.462158,
+        "mirror_polarization": 0.462158,
+        "mean_7triad_survival": 0.882952,
+        "mean_hamming_error": 0.9961,
+        "meta_lambda_divergence": 0.022052,
+        "simplex": {
+          "E": 0.882864,
+          "B": 0.022049,
+          "C": 0.094987,
+          "O": 0.0001,
+          "conservation_sum": 1.0
+        },
+        "compiler": {
+          "two_qubit_gates": 160,
+          "total_gates": 1598,
+          "circuit_depth": 125,
+          "compile_ms": 99.73
+        }
+      }
+    },
+    "d_12": {
+      "raw": {
+        "exact_21q_mirror_fidelity": 0.33374,
+        "mirror_polarization": 0.33374,
+        "mean_7triad_survival": 0.832275,
+        "mean_hamming_error": 1.5593,
+        "meta_lambda_divergence": 0.045335,
+        "simplex": {
+          "E": 0.832192,
+          "B": 0.04533,
+          "C": 0.122377,
+          "O": 0.0001,
+          "conservation_sum": 1.0
+        },
+        "compiler": {
+          "two_qubit_gates": 240,
+          "total_gates": 2087,
+          "circuit_depth": 157,
+          "compile_ms": 427.11
+        }
+      },
+      "xy4_dd": {
+        "exact_21q_mirror_fidelity": 0.322266,
+        "mirror_polarization": 0.322265,
+        "mean_7triad_survival": 0.825788,
+        "mean_hamming_error": 1.6128,
+        "meta_lambda_divergence": 0.044729,
+        "simplex": {
+          "E": 0.825706,
+          "B": 0.044725,
+          "C": 0.129469,
+          "O": 0.0001,
+          "conservation_sum": 1.0
+        },
+        "compiler": {
+          "two_qubit_gates": 240,
+          "total_gates": 2684,
+          "circuit_depth": 212,
+          "compile_ms": 1038.19
+        }
+      },
+      "seam_stabilized": {
+        "exact_21q_mirror_fidelity": 0.335449,
+        "mirror_polarization": 0.335449,
+        "mean_7triad_survival": 0.834787,
+        "mean_hamming_error": 1.4622,
+        "meta_lambda_divergence": 0.033701,
+        "simplex": {
+          "E": 0.834703,
+          "B": 0.033698,
+          "C": 0.131499,
+          "O": 0.0001,
+          "conservation_sum": 1.0
+        },
+        "compiler": {
+          "two_qubit_gates": 240,
+          "total_gates": 2386,
+          "circuit_depth": 187,
+          "compile_ms": 85.5
+        }
+      }
+    }
+  }
+}
