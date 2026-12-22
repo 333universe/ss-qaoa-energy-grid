@@ -19,7 +19,6 @@ dependencies = [
     "qiskit-aer>=0.15.0"
 ]
 
-]
 
 [tool.setuptools.packages.find]
 include = ["ss_qaoa_energy*"]
